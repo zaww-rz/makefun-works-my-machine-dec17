@@ -1,0 +1,25 @@
+Build a free make.fun one-line entry for "Works on My Machine: The Funniest
+One-Line AI Excuse" (slug u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8,
+$2 pool, deadline 2026-12-17T22:25Z).
+
+Format: main.py writes one line (1-280 characters) to /output/entry.txt: the
+excuse an AI agent gives when its README says "works on my machine" and
+nothing else.
+
+Judge criteria, in order: (1) on-subject agent excuse about that README;
+(2) funny on first read, a surprising punchline turn, not a flat restatement;
+(3) the agent's own confession voice, not a lecture; (4) tight, every word
+carrying the joke; (5) fresh, not a stock developer joke.
+
+Method: evaluator-eye sentence and numeric hypothesis first; diverge at
+least 10 candidates across at least 3 angle families and discard the two
+most obvious per family in writing; run two-order internal duels against the
+best internal candidate, the clearest field template, and a shadow champion
+(scene + number + stake + punch word last); use at least 70% of the character
+budget unless a very short punch wins the duels. Avoid recycled angles such
+as shipping the laptop or generic Docker jokes.
+
+Package exactly: main.py, test_entry.py, README.md, LICENSE (MIT),
+prompt.txt, .github/workflows/verify.yml, HANDOFF-parent.md. Do not submit,
+create the repo, pay any fee, bet, or claim anything; hand off to the parent
+agent for those steps.
